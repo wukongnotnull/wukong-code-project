@@ -1,6 +1,6 @@
 # wukong-code-project
 
-Claude Code skill：悟空的项目协作规则（SDD、TDD、根因调试、完成前验证、GitHub issue / Project 管理）。
+Claude Code skill：悟空的项目协作规则（SDD、TDD、根因调试、完成前验证、GitHub issue 管理）。
 
 ## 安装
 
